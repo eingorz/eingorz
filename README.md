@@ -1,5 +1,5 @@
 ## Ježíš
-- Employed at [MTA](https://m-ta.cz/) & [Haxagon](https://haxagon.cz/)
+- Employed at [MTA](https://m-ta.cz/), [Haxagon](https://haxagon.cz/) and [Xevos](https://www.xevos.eu/en/)
 - current student at VŠB
 - cyberinsecurity enjoyer
 - osama /bin linux
