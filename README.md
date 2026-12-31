@@ -8,11 +8,11 @@
 
 ### What I can work with
 
-- Python, PHP, Java, C, Bash, Go
+- C, Java, Go, Python and Rust but mostly when vibecoding.
 - JS (though i have the relationship to it which werner herzog has to french)
-- Rust with AI
 - Docker, Vagrant
 - Cisco switches and routers
+- And quite frankly I can figure out most things thrown at me in a bit, a professional adapts or sum
 
 ### Stuff I made
 - **[SZTOKY](https://eingorz.itch.io/sztoky)**: I can't believe it's not Quake! A shooter made with friends (Godot)
