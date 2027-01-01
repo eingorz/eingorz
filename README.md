@@ -18,4 +18,4 @@
 - **[SZTOKY](https://eingorz.itch.io/sztoky)**: I can't believe it's not Quake! A shooter made with friends (Godot)
 - **[stopar](https://github.com/eingorz/stopar)**: memory scanner and debugger for single-player Linux and Proton games (Rust)
 - **[kmit](https://github.com/eingorz/kmit)**: FPS overlay for any window on Linux (Rust)
-- **[BÖRD](https://github.com/eingorz/BORD)**: a very basic 4chan-imitating imageboard for my friends (PHP, LAMP)
+- **[kachana](https://github.com/eingorz/kachana)**: a very basic 4chan-imitating imageboard for my friends (Go)
