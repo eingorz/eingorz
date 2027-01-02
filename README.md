@@ -16,6 +16,7 @@
 
 ### Stuff I made
 - **[SZTOKY](https://eingorz.itch.io/sztoky)**: I can't believe it's not Quake! A shooter made with friends (Godot)
-- **[stopar](https://github.com/eingorz/stopar)**: memory scanner and debugger for single-player Linux and Proton games (Rust)
-- **[kmit](https://github.com/eingorz/kmit)**: FPS overlay for any window on Linux (Rust)
-- **[kachana](https://github.com/eingorz/kachana)**: easy private social media for your friends, self-hosted and invite-only. (Go)
+- **[stopar](https://github.com/eingorz/stopar)**: for when git gud is not an option. Memory scanner and debugger for singleplayer Linux and Proton games (Rust)
+- **[ohar](https://github.com/eingorz/ohar)**: a good boy that sniffs out what your Steam games are up to behind your back (Rust, eBPF)
+- **[kmit](https://github.com/eingorz/kmit)**: because "feels smooth" is not a unit and mangohud is annoying to use, FPS overlay for any window on Linux (Rust)
+- **[kachana](https://github.com/eingorz/kachana)**: zuck can't see this one. Private social media for your friends, self-hosted and invite-only (Go)
